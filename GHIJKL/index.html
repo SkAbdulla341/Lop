@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home</title>
+    <link rel="stylesheet" href="Smart_Home.css">
+    <link rel="icon" href="images/logo.svg" type="image/icon type">
+    <link href="https://kit-pro.fontawesome.com/releases/v5.15.4/css/pro.min.css" rel="stylesheet">
+</head>
+
+        <div class="devices">
+            
+            <div class="row1">
+
+                <div class="box">
+                    <p>Living Room1</p>
+                    <img src="images/light.svg" alt="light" id="lightimg1">
+                    <i class="fas fa-lightbulb-on light" id="lighton1" style="width: 25px; height: 25px; color: #3976f6;"></i>
+                    <label class="switch">
+                    <input type="checkbox" id="lightswitch1" onchange="light1()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                
+                <div class="box">
+                    <p>Kitchen Room2</p>
+                    <img src="images/light.svg" alt="light" id="lightimg2">
+                    <i class="fas fa-lightbulb-on light" id="lighton2" style="width: 25px; height: 25px; color: #3976f6;"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="lightswitch2"  onchange="light2()" >
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="box">
+                    <p>Bed Room3</p>
+                    <img src="images/light.svg" alt="light" id="lightimg3">
+                    <i class="fas fa-lightbulb-on light" id="lighton3" style="width: 25px; height: 25px; color: #3976f6;"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="lightswitch3"  onchange="light3()" >
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="box">
+                    <p>Bed Lamp4</p>
+                    <img src="images/light.svg" alt="light" id="bedlampimg1">
+                    <i class="fas fa-lightbulb-on light" id="bedlampon1" style="width: 25px; height: 25px; color: #3976f6;"></i>
+                    <label class="switch">
+                        <input type="checkbox" id="bedlampswitch1" onchange="bedlamp1()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="row2">
+                <div class="box">
+                    <p>Living Room5</p>
+                    <img src=" images/fan.svg " alt="fan" id="fan1">
+                    <label class="switch">
+                        <input type="checkbox" id="fanswitch1" onchange="fanrotate1()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="box">
+                    <p>Kitchen Room6</p>
+                    <img src=" images/fan.svg "alt="fan"  id="fan2">
+                    <label class="switch">
+                        <input type="checkbox" id="fanswitch2" onchange="fanrotate2()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="box">
+                    <p>Bed Room7</p>
+                    <img src=" images/fan.svg " alt="fan" id="fan3">
+                    <label class="switch">
+                        <input type="checkbox" id="fanswitch3" onchange="fanrotate3()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+
+                <div class="box">
+                   <p>Dinning Room8</p>
+                    <img src=" images/fan.svg " alt="fan" id="fan4">
+                    <label class="switch">
+                        <input type="checkbox" id="fanswitch4" onchange="fanrotate4()">
+                    
+                    <span class="slider round"></span>
+                    </label>
+                </div>
+
+            </div>
+        </div> 
+    </div>
+
+    <script src="Smart_Home.js"></script>
+    <script></script>
+</body>
+</html>
